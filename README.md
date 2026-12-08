@@ -1,6 +1,6 @@
 
 # CPU/GPU
- It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience.
+ It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience plus many more tweaks for both CPU AND GPU
 
 # Display 
 
