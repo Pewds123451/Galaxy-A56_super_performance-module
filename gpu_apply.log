@@ -1,0 +1,30 @@
+OK sgpu_ifpo_disable requested=[1] readback=[1]
+OK max_thresholds requested=[1 252000:2 450000:3 648000:4 750000:5] readback=[1 252000:2 450000:3 648000:4 750000:5]
+OK min_thresholds requested=[0 252000:80 450000:90 750000:95] readback=[0 252000:80 450000:90 750000:95]
+OK downstay_times requested=[3] readback=[3]
+OK valid_time requested=[2] readback=[2]
+OK wakeup requested=[1] readback=[1]
+OK utilization_source requested=[hw_counter] readback=[hw_counter]
+OK power_ratio requested=[100] readback=[100]
+OK highspeed requested=[1300000 0 0] readback=[highspeed freq load delay        1300000    0     0]
+OK sgpu_polling_ms requested=[1] readback=[1]
+OK mif_governor=performance
+OK int_governor=performance
+OK intcam_governor=performance
+OK mif_min_freq requested=[421000] readback=[421000]
+OK int_min_freq requested=[178000] readback=[178000]
+OK intcam_min_freq requested=[178000] readback=[178000]
+[A56 DEVFREQ] 17000010.devfreq_mif: performance
+[A56 DEVFREQ] 17000020.devfreq_int: performance
+[A56 DEVFREQ] 17000030.devfreq_npu: nop
+[A56 DEVFREQ] 17000040.devfreq_dnc: nop
+[A56 DEVFREQ] 17000050.devfreq_aud: nop
+[A56 DEVFREQ] 17000060.devfreq_disp: performance
+[A56 DEVFREQ] 17000070.devfreq_intcam: nop
+[A56 DEVFREQ] 17000080.devfreq_cam: nop
+[A56 DEVFREQ] 17000090.devfreq_isp: nop
+[A56 DEVFREQ] 170000a0.devfreq_mfc: nop
+[A56 DEVFREQ] 170000b0.devfreq_csis: nop
+[A56 DEVFREQ] 170000c0.devfreq_icpu: performance
+OK gpu_cl_boost_disable requested=[0] readback=[0]
+===== GPU AGGRESSIVE PROFILE FINISHED =====

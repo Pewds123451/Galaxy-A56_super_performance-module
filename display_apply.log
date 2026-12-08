@@ -1,0 +1,11 @@
+===== DISPLAY / TOUCH AGGRESSIVE PROFILE =====
+OK touch_level=2
+OK multitouch_level=2
+OK touch_head=5000 2910000 2600000 1950000
+OK touch_tail=5000 2910000 2600000 1950000
+OK multitouch_head=5000 2910000 2600000 1950000
+OK multitouch_tail=5000 2910000 2600000 1950000
+OK sgpu_ifpo_disable=1
+===== DISPLAY / TOUCH AGGRESSIVE PROFILE FINISHED =====
+cmd: Failure calling service settings: Failed transaction (2147483646)
+cmd: Failure calling service settings: Failed transaction (2147483646)

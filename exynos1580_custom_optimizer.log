@@ -1,0 +1,4 @@
+OK touch.pressure.scale=0.001
+OK persist.sys.scrolling.friction=0
+OK windowsmgr.max_events_per_sec=600
+Exynos 1580 aggressive input/touch properties applied.

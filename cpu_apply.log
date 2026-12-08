@@ -1,0 +1,24 @@
+OK cpuidle_governor=halo
+OK pago_dsu_bw_threshold=2
+OK pago_dsu_boost_threshold=15
+OK pago_dsu_force_boost_ms=300
+OK pago_dsu_domain0_perf=1
+OK pago_dsu_domain4_perf=1
+OK pago_dsu_domain7_perf=1
+OK pago_mif_bw_threshold=2
+OK pago_mif_boost_threshold=15
+OK pago_mif_force_boost_ms=300
+OK pago_mif_domain0_perf=1
+OK pago_mif_domain4_perf=1
+OK pago_mif_domain7_perf=1
+OK pago_update_period=1
+OK pago_enable=1
+OK sysbusy_state0_boost_duration=0
+OK sysbusy_state1_boost_duration=0
+OK sysbusy_state2_boost_duration=0
+OK sysbusy_state3_boost_duration=0
+OK sysbusy_somac_interval=1
+OK sysbusy_control=0
+[A56 PERF] /sys/devices/system/cpu/cpufreq/policy0 governor: performance
+[A56 PERF] /sys/devices/system/cpu/cpufreq/policy4 governor: performance
+[A56 PERF] /sys/devices/system/cpu/cpufreq/policy7 governor: performance

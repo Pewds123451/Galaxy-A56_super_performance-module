@@ -1,0 +1,7 @@
+=== storage_apply start: Tue Dec  8 05:36:10 +03 2026 ===
+sda: sched=[none] mq-deadline kyber bfq ssg  | ra=256 | rq=2
+sdb: sched=[none] mq-deadline kyber bfq ssg  | ra=256 | rq=2
+sdc: sched=[none] mq-deadline kyber bfq ssg  | ra=256 | rq=2
+sdd: sched=[none] mq-deadline kyber bfq ssg  | ra=256 | rq=2
+sde: sched=[none] mq-deadline kyber bfq ssg  | ra=256 | rq=2
+=== storage_apply done ===
