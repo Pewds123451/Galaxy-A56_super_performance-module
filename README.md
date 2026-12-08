@@ -2,10 +2,11 @@
 # CPU/GPU
  It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience plus many more tweaks for both CPU AND GPU
 
-# Display 
+# Display
 
-- it applies tweaks to Display to ensure smooth touching while scrolling and gaming.
+- it applies tweaks touch and surfaceflinger to ensure smooth touching while scrolling and gaming.
 
+it sets the min refresh rate and the max refresh rate to 120hz.
 
 #Storage
 
