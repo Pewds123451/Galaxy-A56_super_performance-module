@@ -4,7 +4,7 @@
 
 # Display
 
-- it applies tweaks touch and surfaceflinger to ensure smooth touching while scrolling and gaming.
+- it applies tweaks to touch and surfaceflinger to ensure smooth touching while scrolling and gaming.
 
 it sets the min refresh rate and the max refresh rate to 120hz.
 
