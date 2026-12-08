@@ -1,9 +1,17 @@
+
 # CPU/GPU
  It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience.
 
-# It applies tweaks to display to ensure smooth touching while scrolling and gaming.
+# display 
 
-# It applies tweaks to Storage.
+- it applies tweaks to Display to ensure smooth touching while scrolling and gaming.
+
+
+#Storage
+
+It changes the scheduler to none and set the read-ahed to 256kb for sda/sdb/sdc/sdd/sde
+
+- it changes rq_affinity to 2
 
 # It applies Tweaks to RAM
 
