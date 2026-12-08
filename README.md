@@ -2,7 +2,7 @@
 # CPU/GPU
  It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience.
 
-# display 
+# Display 
 
 - it applies tweaks to Display to ensure smooth touching while scrolling and gaming.
 
@@ -13,7 +13,9 @@ It changes the scheduler to none and set the read-ahed to 256kb for sda/sdb/sdc/
 
 - it changes rq_affinity to 2
 
-# It applies Tweaks to RAM
+# Ram
+
+set swappnies to 100 to balance between saving ram to Zram and the actual ram so you never ran out of ram.
 
              ----- Caution -----
 
