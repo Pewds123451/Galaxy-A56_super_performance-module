@@ -1,3 +1,11 @@
-# Galaxy-A56_super_performance-module
-this is an open soruce script-based kernel level module which is made to turn your Galaxy A56 into a super fast phone and eliminates most of the lag including the quick panel lag. It supports A55/A56/A57 too.
+# It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience.
+
+# It applies tweaks to display to ensure smooth touching while scrolling and gaming.
+
+# It applies tweaks to Storage.
+
+# It applies Tweaks to RAM
+
+             ----- Caution -----
+
 This module modifies some thermal settings inclding raising the thermal trip points limit of the phone from 85c ( stock ) to 95c and also disable TMU on CPU Big core and mid core which will prevent the kernel from turning off the cores when the fixed temp is passed.
