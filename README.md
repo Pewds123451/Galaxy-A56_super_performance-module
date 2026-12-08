@@ -1,4 +1,5 @@
-# It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience.
+# CPU/GPU
+ It applies tweaks to CPU and GPU and forces their government to performance for CPU and Interactive for GPU to ensure smooth experience.
 
 # It applies tweaks to display to ensure smooth touching while scrolling and gaming.
 
