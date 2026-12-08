@@ -4,19 +4,19 @@
 
 # Display
 
-- it applies tweaks to touch and surfaceflinger to ensure smooth touching while scrolling and gaming.
+● it applies tweaks to touch and surfaceflinger to ensure smooth touching while scrolling and gaming.
 
-it sets the min refresh rate and the max refresh rate to 120hz.
+● it sets the min refresh rate and the max refresh rate to 120hz.
 
 #Storage
 
-It changes the scheduler to none and set the read-ahed to 256kb for sda/sdb/sdc/sdd/sde
+● It changes the scheduler to none and set the read-ahed to 256kb for sda/sdb/sdc/sdd/sde
 
-- it changes rq_affinity to 2
+●  it changes rq_affinity to 2
 
 # Ram
 
-set swappnies to 100 to balance between saving ram to Zram and the actual ram so you never ran out of ram.
+● set swappnies to 100 to balance between saving ram to Zram and the actual ram so you never ran out of ram.
 
              ----- Caution -----
 
