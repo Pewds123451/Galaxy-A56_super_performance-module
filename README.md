@@ -8,7 +8,7 @@
 
 • it sets the min refresh rate and the max refresh rate to 120hz.
 
-#Storage
+# Storage
 
 • It changes the scheduler to none and set the read-ahed to 256kb for sda/sdb/sdc/sdd/sde
 
