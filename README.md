@@ -20,4 +20,4 @@
 
              ----- Caution -----
 
-This module modifies some thermal settings inclding raising the thermal trip points limit of the phone from 85c ( stock ) to 95c and also disable TMU on CPU Big core and mid core which will prevent the kernel from turning off the cores when the fixed temp is passed.
+This module modifies some thermal settings including raising the thermal trip points limit of the phone from 85c ( stock ) to 95c and also disable TMU on CPU Big core and mid core which will prevent the kernel from turning off the cores when the fixed temp is passed.
